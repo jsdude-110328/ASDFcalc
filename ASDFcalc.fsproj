@@ -6,8 +6,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Include="Funs.fs" />
-    <Compile Include="Program.fs" />
+    <Compile Include="src/Funs.fs" />
+    <Compile Include="src/Program.fs" />
   </ItemGroup>
 
 </Project>
