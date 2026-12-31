@@ -1,2 +1,5 @@
 obj/
 obj/**
+.fake
+bin/
+bin/**
