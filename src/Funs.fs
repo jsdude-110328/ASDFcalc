@@ -37,4 +37,4 @@ let num_rsa (enc_or_dec: string) (type_num: int) (message: int) =
     | ("encode", 2048) -> modpow message 13 2049
     | ("decode", 1024) -> modpow message 749 1027
     | ("decode", 2048) -> modpow message 105 2049
-    | _ -> 0I // RSA 인코딩 함수
+    | _ -> 0I // RSA 인코딩 및 디코딩용 함수
