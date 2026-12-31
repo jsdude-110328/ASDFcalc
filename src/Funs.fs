@@ -30,11 +30,3 @@ let modpow (bse: int) (exp: int) (m: int) =
             0I
 
     (loop bse exp 1I) % (bigint m) // RSA 함수를 위한 헬퍼 함수
-
-let num_rsa (enc_or_dec: string) (type_num: int) (message: int) =
-    match (enc_or_dec, type_num) with
-    | ("encode", 1024) -> modpow message 5 1027
-    | ("encode", 2048) -> modpow message 13 2049
-    | ("decode", 1024) -> modpow message 749 1027
-    | ("decode", 2048) -> modpow message 105 2049
-    | _ -> 0I // RSA 인코딩 및 디코딩용 함수
