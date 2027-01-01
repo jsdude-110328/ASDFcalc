@@ -6,8 +6,9 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Include="src/Domain.fs" />
     <Compile Include="src/Funs.fs" />
-    <Compile Include="src/PrintCli.fs" />
+    <Compile Include="src/Cli.fs" />
     <Compile Include="src/Program.fs" />
   </ItemGroup>
 

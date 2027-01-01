@@ -20,17 +20,6 @@ let npr (n: int) (r: int) =
 let ncr (n: int) (r: int) = (npr n r) / (fact r)
 // 조합 연산
 
-// let modpow (bse: int) (exp: int) (m: int) =
-// let rec loop (foo: int) (bar: int) (result: bigint) =
-// if bar = 0 then
-// result
-// else if bar > 0 then
-// loop foo (bar - 1) ((bigint foo) * result)
-// else
-//  0I
-
-// (loop bse exp 1I) % (bigint m) // RSA 함수를 위한 헬퍼 함수
-
 let modpow (bse: int) (exp: int) (m: int) : bigint =
     let bigBase = bigint bse
     let bigM = bigint m
@@ -43,4 +32,4 @@ let modpow (bse: int) (exp: int) (m: int) : bigint =
         else
             0I
 
-    loop exp 1I
+    loop exp 1I // RSA 함수를 위한 헬퍼 함수
