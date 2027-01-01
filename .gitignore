@@ -3,3 +3,4 @@ obj/**
 .fake
 bin/
 bin/**
+src/test.fsx
