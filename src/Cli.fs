@@ -51,6 +51,7 @@ let parseCommand (line: string) : commandList option =
             | Some Bit1024, Some msgInt when msgInt < 1024 -> Some(Decode(Bit1024, msgInt))
             | Some Bit2048, Some msgInt when msgInt < 2048 -> Some(Decode(Bit2048, msgInt))
             | _ -> None
+        | "prime", [| _; n |] -> strToInt n |> Option.map Prime
         | _ -> None
 
 let execute (cmd: commandList) =
@@ -64,4 +65,5 @@ let execute (cmd: commandList) =
     | Encode(Bit2048, msg) -> printfn "%O" (Funs.modpow msg 13 2049)
     | Decode(Bit1024, msg) -> printfn "%O" (Funs.modpow msg 749 1027)
     | Decode(Bit2048, msg) -> printfn "%O" (Funs.modpow msg 105 2049)
+    | Prime n -> printfn "%b" (Funs.primeTest n)
     | Quit -> printfn "프로그램을 종료합니다."

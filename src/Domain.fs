@@ -12,4 +12,5 @@ type commandList =
     | Ncr of n: int * r: int
     | Encode of rsaKeySize * msg: int
     | Decode of rsaKeySize * msg: int
+    | Prime of int
     | Quit

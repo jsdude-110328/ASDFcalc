@@ -33,3 +33,17 @@ let modpow (bse: int) (exp: int) (m: int) : bigint =
             0I
 
     loop exp 1I // RSA 함수를 위한 헬퍼 함수
+
+let rec gcd (a: int) (b: int) =
+    let x = max a b
+    let y = min a b
+    if y = 0 then x else gcd y (x % y)
+
+let lcm (a: int) (b: int) = a * b / (gcd a b)
+
+let primeTest (n: int) =
+    match n with
+    | n when n <= 1 -> false
+    | _ ->
+        let numList = List.init ((float n) |> sqrt |> floor |> int) (fun i -> i + 1)
+        numList |> List.tail |> List.filter (fun x -> n % x = 0) |> List.isEmpty
